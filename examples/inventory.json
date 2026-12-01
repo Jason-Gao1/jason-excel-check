@@ -1,0 +1,5 @@
+{
+  "aliases": {"sku": ["商品编码", "SKU"], "bin": ["库位"], "quantity": ["数量"]},
+  "required": ["sku", "bin", "quantity"],
+  "key": ["sku", "bin"]
+}
