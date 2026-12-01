@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jason-excel-check"
+version = "0.1.0"
+description = "Read-only Excel import checks with exact worksheet coordinates"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Jason Gao"}]
+keywords = ["excel", "xlsx", "validation", "data-quality"]
+dependencies = ["openpyxl>=3.1.5,<4", "defusedxml>=0.7.1,<1"]
+
+[project.scripts]
+jason-excel-check = "jason_excel_check:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
